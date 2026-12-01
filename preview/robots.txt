@@ -1,4 +1,4 @@
 User-Agent: *
 Allow: /
 
-Sitemap: https://gegecam30.github.io/kgm/sitemap.xml
+Sitemap: https://kgm-industrias.com/sitemap.xml
