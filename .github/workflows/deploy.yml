@@ -30,7 +30,7 @@ jobs:
       - name: Build Next.js Static Export
         run: npm run build
       # La vista previa de las ramas "mejora/**" vive en gh-pages/preview (ver preview.yml).
-      # Pages publica desde Actions, así que se incluye en el mismo artefacto: /kgm/preview/
+      # Pages publica desde Actions, así que se incluye en el mismo artefacto: /preview/
       - name: Checkout de gh-pages (vista previa)
         uses: actions/checkout@v4
         continue-on-error: true

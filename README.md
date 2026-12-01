@@ -30,7 +30,7 @@ Antes de publicar, completar en `contact`:
 - `whatsapp`: número solo con dígitos, con código de país (ej. `51987654321`). Si queda vacío, no aparece el botón de WhatsApp.
 - `email`: confirmar que el buzón existe; el formulario envía la solicitud a esa dirección.
 
-Si se usa un dominio propio, cambiar `site.origin` y `site.basePath` en `kgm-data.ts` y `basePath` en `next.config.mjs`.
+La web se publica en https://kgm-industrias.com (dominio propio configurado en GitHub Pages y DNS en Hostinger). Si cambia el dominio, actualizar `site.origin` en `kgm-data.ts` y el dominio en Settings → Pages.
 
 ## Desarrollo
 

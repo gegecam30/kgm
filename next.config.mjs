@@ -1,10 +1,8 @@
 /** @type {import('next').NextConfig} */
-const isProd = process.env.NODE_ENV === "production";
-
 const nextConfig = {
   output: "export",
-  // NEXT_BASE_PATH permite compilar la vista previa en /kgm/preview sin tocar la web publicada.
-  basePath: process.env.NEXT_BASE_PATH ?? (isProd ? "/kgm" : ""),
+  // La web vive en la raíz de kgm-industrias.com; NEXT_BASE_PATH compila la vista previa en /preview.
+  basePath: process.env.NEXT_BASE_PATH ?? "",
   trailingSlash: true,
   images: {
     unoptimized: true,

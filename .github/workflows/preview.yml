@@ -3,7 +3,7 @@ name: Vista previa en GitHub Pages
 # Cada push a una rama "mejora/**" compila el sitio, lo guarda en la
 # subcarpeta /preview/ de la rama gh-pages y relanza el despliegue de main,
 # que publica esa carpeta en:
-#   https://gegecam30.github.io/kgm/preview/
+#   https://kgm-industrias.com/preview/
 # El contenido de la web principal sigue saliendo de main.
 
 on:
@@ -37,7 +37,7 @@ jobs:
 
       - name: Compilar vista previa
         env:
-          NEXT_BASE_PATH: /kgm/preview
+          NEXT_BASE_PATH: /preview
           NEXT_PUBLIC_NOINDEX: "1"
         run: npm run build
 

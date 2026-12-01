@@ -121,10 +121,9 @@ export const kgm: KgmData = {
     foundedISO: "2014-07-01",
   },
   site: {
-    // Dominio público. Con dominio propio: origin = "https://www.dominio.pe" y basePath = "".
-    // basePath debe coincidir con el de next.config.mjs.
-    origin: "https://gegecam30.github.io",
-    basePath: "/kgm",
+    // Dominio público. basePath debe coincidir con el de next.config.mjs.
+    origin: "https://kgm-industrias.com",
+    basePath: "",
   },
   seo: {
     title: "KGM INDUSTRIAS E.I.R.L. | Ingeniería de mantenimiento en Lima",
