@@ -335,7 +335,7 @@ export const kgm: KgmData = {
     legalTitle: "Sede legal y operativa",
     labels: { address: "Dirección", email: "Correo", phone: "Celular", landline: "Teléfono fijo", whatsapp: "WhatsApp", hours: "Horario" },
     address: "Av. La Paz 2420, Urb. Miramar, San Miguel, Lima, Perú",
-    email: "kgm-industrias@hotmail.com",
+    email: "kgm.gerencia@kgm-industrias.com",
     mapsUrl: "https://www.google.com/maps/search/?api=1&query=Av.+La+Paz+2420+San+Miguel+Lima",
     // TODO: crear el formulario en Formspree (o similar) y pegar aquí su URL, ej. "https://formspree.io/f/xxxxxx".
     formEndpoint: "",
