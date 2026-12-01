@@ -224,7 +224,7 @@ export const kgm: KgmData = {
     labels: { address: "Dirección", email: "Correo", phone: "Teléfono", whatsapp: "WhatsApp", hours: "Horario" },
     address: "Av. La Paz 2420, Urb. Miramar, San Miguel, Lima, Perú",
     // TODO: confirmar que este buzón existe y recibe correo antes de publicar.
-    email: "contacto@kgmindustrias.com.pe",
+    email: "kgm.gerencia@kgm-industrias.com",
     // TODO: completar con el número real. Vacío = no se muestra.
     phone: "",
     // TODO: completar con el número de WhatsApp (solo dígitos, con 51). Vacío = no se muestra.
